@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Dataset files
+dataset/raw/
+*.pcap
+*.pcapng
+
+# Trained models
+*.joblib
+*.pkl
+
+# Operating system
+.DS_Store
+Thumbs.db
