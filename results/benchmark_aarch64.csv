@@ -1,0 +1,12 @@
+,Tam model,Gomulu model (Set B)
+Kolon,76.0,33.0
+Destek vektoru,1183.0,1229.0
+Dosya boyutu (KB),729.861,343.4
+"Hazirlama (ms, ortanca)",63.581,62.272
+"Model (ms, ortanca)",1.563,1.416
+"Toplam (ms, ortanca)",65.144,63.679
+"Toplam (ms, %95)",65.996,64.511
+Baglanti/sn (tek tek),15.229,15.57
+Baglanti/sn (1000'lik toplu),2301.702,3232.608
+"RAM: program toplam, en yuksek (MB)",187.496,186.691
+RAM: model ve olcumun ekledigi (MB),45.195,44.398
